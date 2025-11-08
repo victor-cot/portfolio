@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="file.js" defer></script>
+</head>
+<body>
+    <header id="Cabecalho">
+        <nav class="CabecalhoNav">
+            <a href="#Projetos" class="CabecalhoTexto">Projetos</a>
+            <a href="#Tecnologias" class="CabecalhoTexto">Tecnologias</a>
+            <a href="#Inicio" class="CabecalhoTexto">Início</a>
+            <a href="#SobreMim" class="CabecalhoTexto">Sobre mim</a>
+            <a href="#Contato" class="CabecalhoTexto">! Contato !</a>
+            <button id="themeToggle" class="theme-toggle CabecalhoToggle" type="button" aria-label="Ativar modo claro">
+                <span class="theme-toggle__icon" aria-hidden="true">🌙</span>
+            </button>
+        </nav>
+    </header>
+
+    <section id="Inicio" class="secao">
+        <div class="container">
+            <div class="TextoInicio">
+                <h1>Oi, eu sou o <span class="destaque">Victor Oliveira</span></h1>
+                <p class="subtitulo">Desenvolvedor Full Stack</p>
+                <div class="botoes-inicio">
+                    <a href="#Projetos" class="btn btn-primary">Ver Projetos</a>
+                    <a href="#Contato" class="btn btn-secondary">Entrar em Contato</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="SobreMim" class="secao">
+        <div class="container">
+            <h2 class="titulo-secao">Sobre mim</h2>
+            <div class="sobre-conteudo">
+                <div class="sobre-texto">
+                    <p>
+                        Olá! Sou um desenvolvedor apaixonado por resolver problemas reais e criar soluções digitais inovadoras. 
+                        Tenho experiência em desenvolvimento web, trabalhando com tecnologias modernas 
+                        para criar aplicações robustas e escaláveis.
+                    </p>
+                    <p>
+                        Minha jornada na programação começou durante a pandemia em meados de 2020 e desde então 
+                        tenho me dedicado a aprender e aplicar as melhores práticas de desenvolvimento.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="Tecnologias" class="secao">
+        <div class="container">
+            <h2 class="titulo-secao">Tecnologias</h2>
+            <div class="tecnologias-grid">
+                <div class="tecnologia-item">
+                    <h3>Frontend</h3>
+                    <ul>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>React</li>
+                    </ul>
+                </div>
+                <div class="tecnologia-item">
+                    <h3>Backend</h3>
+                    <ul>
+                        <li>Python</li>
+                        <li>C#</li>
+                        <li>MySQL</li>
+                        <li>PostgreSQL</li>
+                    </ul>
+                </div>
+                <div class="tecnologia-item">
+                    <h3>Ferramentas</h3>
+                    <ul>
+                        <li>Git</li>
+                        <li>Figma</li>
+                        <li>Cursor</li>
+                        <li>Docker</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="Projetos" class="secao">
+        <div class="container">
+            <h2 class="titulo-secao">Projetos</h2>
+            <div class="projetos-grid">
+                <div class="projeto-card">
+                    <div class="projeto-imagem"></div>
+                    <div class="projeto-info">
+                        <h3>Projeto 1</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam repudiandae cumque accusamus quaerat iste tempore sapiente quia porro libero quos non, mollitia rem dolorem sunt adipisci asperiores earum eligendi sequi.</p>
+                        <div class="projeto-links">
+                            <a href="#" class="btn-link">Ver Projeto</a>
+                            <a href="#" class="btn-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="projeto-card">
+                    <div class="projeto-imagem"></div>
+                    <div class="projeto-info">
+                        <h3>Projeto 2</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut veniam, omnis repellat dolor fuga facere ex dolore ipsa numquam illum non explicabo est dolorum rerum nulla culpa vero voluptatum dicta.</p>
+                        <div class="projeto-links">
+                            <a href="#" class="btn-link">Ver Projeto</a>
+                            <a href="#" class="btn-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="projeto-card">
+                    <div class="projeto-imagem"></div>
+                    <div class="projeto-info">
+                        <h3>Projeto 3</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut veniam, omnis repellat dolor fuga facere ex dolore ipsa numquam illum non explicabo est dolorum rerum nulla culpa vero voluptatum dicta.</p>
+                        <div class="projeto-links">
+                            <a href="#" class="btn-link">Ver Projeto</a>
+                            <a href="#" class="btn-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="Contato" class="secao">
+        <div class="container">
+            <h2 class="titulo-secao">Contato</h2>
+            <div class="contato-wrapper">
+                <div class="contato-info">
+                    <p class="contato-texto">Estou aberto a novas oportunidades e projetos. Entre em contato!</p>
+                    <div class="contato-links">
+                        <a href="mailto:victor.o.almeida@hotmail.com" class="contato-item">
+                            <span class="contato-label">Email:</span>
+                            <span class="contato-value">victor.o.almeida@hotmail.com</span>
+                        </a>
+                        <a href="https://linkedin.com/in/seuperfil" target="_blank" class="contato-item">
+                            <span class="contato-label">LinkedIn:</span>
+                            <span class="contato-value">linkedin.com/in/seuperfil</span>
+                        </a>
+                        <a href="https://github.com/VictoOliv/VictoOliv" target="_blank" class="contato-item">
+                            <span class="contato-label">GitHub:</span>
+                            <span class="contato-value">https://github.com/VictoOliv/VictoOliv</span>
+                        </a>
+                    </div>
+                </div>
+                <form class="contato-form" id="contatoForm" novalidate>
+                    <div class="form-group">
+                        <label for="contatoNome">Nome</label>
+                        <input type="text" id="contatoNome" name="nome" autocomplete="name" placeholder="Seu nome completo" required>
+                        <small class="form-helper">Somente letras e espaços</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="contatoTelefone">Telefone</label>
+                        <input type="tel" id="contatoTelefone" name="telefone" autocomplete="tel" placeholder="(00) 00000-0000" required>
+                        <small class="form-helper">Formato: (DD) 9XXXX-XXXX</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="contatoEmail">Email</label>
+                        <input type="email" id="contatoEmail" name="email" autocomplete="email" placeholder="seuemail@exemplo.com" required>
+                        <small class="form-helper">Utilize um email válido</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="contatoMensagem">Mensagem</label>
+                        <textarea id="contatoMensagem" name="mensagem" rows="5" placeholder="Como posso ajudar?" maxlength="500" required></textarea>
+                        <div class="form-helper contador">
+                            <span id="contatoMensagemContador">0</span>/500 caracteres
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">Enviar mensagem</button>
+                    <p class="form-feedback" id="contatoFeedback" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Victor Oliveira F. de Almeida. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
